@@ -7,3 +7,4 @@
 * 2 big wheels
 * 2 small wheels
 * 9V battery
+* Battery switch
