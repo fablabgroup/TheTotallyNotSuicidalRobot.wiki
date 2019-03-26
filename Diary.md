@@ -5,7 +5,7 @@
 More planning. Questions in FabLab about motors and sensors. Measuring different components and sketching dimensions of suicidebot. Coding and modeling begins.  
 
 ## 3rd week
-
+https://www.tinkercad.com/things/duXifHIHx2z
 ## 4th week
 
 ## 5th week
