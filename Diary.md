@@ -22,8 +22,12 @@ Some problems with laser cutting / body modeling.
 ![Picture of the first draft](https://github.com/fablabgroup/TheTotallyNotSuicidalRobot/blob/master/20190412_2.jpg)
 ## 6th week (15.4-21.4)
  Pieces of box are finally done. Didn't have time for cutting holes for the sensors. This was supposed to be done in friday, but we didn't take the Easter into account. For the support wheels we decide on special wheels which can rotate both forwards and sideways. They are to be connected with an axle.
-
+![Circuit in the box](https://github.com/fablabgroup/TheTotallyNotSuicidalRobot/blob/master/20190417.jpg)
  The circuit seems to be working. Wires are soldered onto motors. 
 
 ## 7th week (22.4-28.4)
- Final attempt to get the suicidebot to work: Holes are drilled into boards and wheels and sensors are placed on their places. The biggest problem the whole project has been to get the motors to rotate the wheels: Holes in wheels are too big for the motor axle. Multiple holsters were made but they all failed. Finally we clued the wheels to their motors. After this it was discovered that the suicidebot is not able to move. The front (support) wheels cause too much resistance and motors are too weak for the heavy body.
+ Final attempt to get the suicidebot to work: Holes are drilled into boards and wheels and sensors are placed on their places. The biggest problem the whole project has been to get the motors to rotate the wheels: Holes in wheels are too big for the motor axle. Multiple holsters were made but they all failed. Finally we clued the wheels to their motors. After this it was discovered that the suicidebot is not able to move. The front (support) wheels cause too much resistance and motors are too weak for the heavy body. At this time we ran out of time and had to accept unfinished project. The final presentation was next day.
+
+![Insides. Parts aren't attached due to unfinished project](https://github.com/fablabgroup/TheTotallyNotSuicidalRobot/blob/master/20190423_1.jpg)
+
+![Outsides.](https://github.com/fablabgroup/TheTotallyNotSuicidalRobot/blob/master/20190423_2.jpg)
